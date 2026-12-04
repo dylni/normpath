@@ -16,4 +16,4 @@ exclude = [".*", "tests.rs", "/rustfmt.toml", "/src/bin", "/tests"]
 proc-macro = true
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Wdk_System_SystemServices", "Win32_Foundation", "Win32_System_SystemInformation"] }
+windows-sys = { version = "0.101", features = ["Wdk_System_SystemServices", "Win32_Foundation", "Win32_System_SystemInformation"] }
